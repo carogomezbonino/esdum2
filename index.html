@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Encuentro Sincrónico - Práctica 5: Diálogos sobre IA en Educación. Especialización en Docencia Universitaria - UNCuyo">
+    <meta name="keywords" content="IA, educación, inteligencia artificial, docencia universitaria, ESDU">
+    <title>Encuentro Sincrónico - Práctica 5 | ESDU</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER FIJO -->
+    <header class="header-sticky" id="header">
+        <div class="container header-container">
+            <img src="https://esdu.ffyl.uncu.edu.ar/pluginfile.php/1/theme_adaptable/logo/1710238677/Logo_Esdu_Extendido.png" alt="Logo ESDU" class="logo">
+            <div class="header-info">
+                <h1>Encuentro Sincrónico - 31 de Octubre 2025</h1>
+                <p>Práctica 5: Diálogos sobre IA en Educación</p>
+            </div>
+            <div class="header-actions">
+                <div id="countdown-main" class="countdown-main">
+                    <div class="countdown-label">Inicio del encuentro:</div>
+                    <div class="countdown-display">--:--:--</div>
+                </div>
+                <a href="https://bit.ly/esdu-meet" target="_blank" rel="noopener noreferrer" class="btn-primary btn-meet">🔗 Enlace Meet</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN LATERAL -->
+    <aside class="sidebar" id="sidebar">
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav-moments" aria-label="Navegación por momentos">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <ul>
+                <li class="active">
+                    <a href="#inicio">
+                        <span class="moment-icon">🏠</span>
+                        <span class="moment-text">Inicio</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#momento1">
+                        <span class="moment-icon">🎉</span>
+                        <span class="moment-text">Bienvenida lúdica</span>
+                        <span class="moment-time">10 min</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#momento2">
+                        <span class="moment-icon">🗣️</span>
+                        <span class="moment-text">Reconocer biografías</span>
+                        <span class="moment-time">15 min</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#momento3">
+                        <span class="moment-icon">🎮</span>
+                        <span class="moment-text">Conceptualizar jugando</span>
+                        <span class="moment-time">20 min</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#momento4">
+                        <span class="moment-icon">🎨</span>
+                        <span class="moment-text">Explorar creando</span>
+                        <span class="moment-time">35 min</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#momento5">
+                        <span class="moment-icon">💭</span>
+                        <span class="moment-text">Cierre reflexivo</span>
+                        <span class="moment-time">10 min</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content" id="main-content">
+        
+        <!-- HERO SECTION -->
+        <section class="hero" id="inicio">
+            <div class="hero-overlay">
+                <blockquote class="hero-quote">
+                    "Toda integración tecnológica reflexiva debe partir del reconocimiento honesto de nuestras percepciones, emociones y contextos específicos."
+                </blockquote>
+                <button class="btn-primary btn-large" onclick="document.getElementById('momento1').scrollIntoView({behavior: 'smooth'})">
+                    Comenzar el encuentro
+                </button>
+            </div>
+        </section>
+
+        <!-- PROPÓSITO DEL ENCUENTRO -->
+        <section class="section-purpose">
+            <div class="card collapsible">
+                <h2 class="card-title collapsible-trigger">
+                    🎯 ¿Qué vamos a hacer hoy?
+                    <span class="collapsible-icon">+</span>
+                </h2>
+                <div class="card-content collapsible-content">
+                    <p>Propiciar una experiencia colectiva y significativa de exploración y reflexión sobre la IA en educación, integrando tres ejes fundamentales:</p>
+                    <div class="purpose-grid">
+                        <div class="purpose-item">
+                            <span class="purpose-number">1</span>
+                            <h3>Reconocer</h3>
+                            <p>Nuestra propia experiencia y biografía tecnológica con IA</p>
+                        </div>
+                        <div class="purpose-item">
+                            <span class="purpose-number">2</span>
+                            <h3>Conceptualizar</h3>
+                            <p>Fundamentos desde el libro digital <em>Conceptualizamos</em></p>
+                        </div>
+                        <div class="purpose-item">
+                            <span class="purpose-number">3</span>
+                            <h3>Explorar</h3>
+                            <p>Uso creativo de IA en clave pedagógica mediante la creación del avatar digital</p>
+                        </div>
+                    </div>
+                    <p class="purpose-footer">Todo ello con una mirada crítica, ética y fundamentada en los marcos teóricos del módulo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIMELINE VISUAL -->
+        <section class="section-timeline">
+            <h2>📅 Estructura del encuentro (90 minutos)</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">🎉</div>
+                    <div class="timeline-content">
+                        <h3>Bienvenida lúdica</h3>
+                        <p class="timeline-duration">10 minutos</p>
+                        <p class="timeline-format"><span class="badge badge-format">Plenario</span></p>
+                        <p>Activar presencia y generar clima grupal</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">🗣️</div>
+                    <div class="timeline-content">
+                        <h3>Reconocer biografías</h3>
+                        <p class="timeline-duration">15 minutos</p>
+                        <p class="timeline-format"><span class="badge badge-format">Plenario</span></p>
+                        <p>Recuperar experiencias personales con IA</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">🎮</div>
+                    <div class="timeline-content">
+                        <h3>Conceptualizar jugando</h3>
+                        <p class="timeline-duration">20 minutos</p>
+                        <p class="timeline-format"><span class="badge badge-format">Grupos</span></p>
+                        <p>Desmitificar ideas sobre IA</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">🎨</div>
+                    <div class="timeline-content">
+                        <h3>Explorar creando</h3>
+                        <p class="timeline-duration">35 minutos</p>
+                        <p class="timeline-format"><span class="badge badge-format">Individual</span></p>
+                        <p>Crear avatar digital con IA</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">💭</div>
+                    <div class="timeline-content">
+                        <h3>Cierre reflexivo</h3>
+                        <p class="timeline-duration">10 minutos</p>
+                        <p class="timeline-format"><span class="badge badge-format">Plenario</span></p>
+                        <p>Sintetizar aprendizajes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MOMENTO 1: BIENVENIDA LÚDICA -->
+        <section id="momento1" class="section-moment">
+            <div class="moment-header">
+                <h2>🎉 Momento 1: Bienvenida lúdica y encuadre</h2>
+                <div class="timer" data-duration="600" data-moment="1">
+                    <div class="timer-display">10:00</div>
+                    <div class="timer-controls">
+                        <button class="btn-timer" data-action="start" aria-label="Iniciar cronómetro">▶️</button>
+                        <button class="btn-timer" data-action="pause" aria-label="Pausar cronómetro">⏸️</button>
+                        <button class="btn-timer" data-action="reset" aria-label="Reiniciar cronómetro">🔄</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-objective">
+                <p><strong>Objetivo:</strong> Activar presencia, generar clima grupal, visibilizar diversidad de posturas y crear conexión emocional.</p>
+            </div>
+
+            <!-- Dinámica Cámaras que piensan -->
+            <div class="card">
+                <h3>🎥 Cámaras que piensan</h3>
+                <div class="collapsible-content open">
+                    <p class="instructions"><strong>¿Cómo funciona?</strong></p>
+                    <ul class="instructions-list">
+                        <li>Se leerán afirmaciones sobre inteligencia artificial</li>
+                        <li>Si te identificas con la afirmación: <strong>ENCIENDE</strong> tu cámara 📹</li>
+                        <li>Si no te identificas: <strong>APAGA</strong> tu cámara</li>
+                        <li>No hay respuestas correctas o incorrectas</li>
+                    </ul>
+                    <p class="instructions-goal"><em>Objetivo: Crear una "foto colectiva" de nuestras percepciones sobre IA</em></p>
+                </div>
+                
+                <div class="carousel" id="carousel-afirmaciones">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="afirmacion-card">
+                                <span class="afirmacion-number">Afirmación 1/7</span>
+                                <p class="afirmacion-text">Usé ChatGPT o alguna IA generativa más de tres veces este mes</p>
+                                <div class="afirmacion-icons">
+                                    <span class="icon-camera-on">📹 Cámara ON</span>
+                                    <span class="icon-camera-off">🚫 Cámara OFF</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="afirmacion-card">
+                                <span class="afirmacion-number">Afirmación 2/7</span>
+                                <p class="afirmacion-text">Me genera más curiosidad que miedo la inteligencia artificial</p>
+                                <div class="afirmacion-icons">
+                                    <span class="icon-camera-on">📹 Cámara ON</span>
+                                    <span class="icon-camera-off">🚫 Cámara OFF</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="afirmacion-card">
+                                <span class="afirmacion-number">Afirmación 3/7</span>
+                                <p class="afirmacion-text">Creo que mis estudiantes usan IA más de lo que imagino</p>
+                                <div class="afirmacion-icons">
+                                    <span class="icon-camera-on">📹 Cámara ON</span>
+                                    <span class="icon-camera-off">🚫 Cámara OFF</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="afirmacion-card">
+                                <span class="afirmacion-number">Afirmación 4/7</span>
+                                <p class="afirmacion-text">Me preocupa que la IA reemplace mi rol como docente</p>
+                                <div class="afirmacion-icons">
+                                    <span class="icon-camera-on">📹 Cámara ON</span>
+                                    <span class="icon-camera-off">🚫 Cámara OFF</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="afirmacion-card">
+                                <span class="afirmacion-number">Afirmación 5/7</span>
+                                <p class="afirmacion-text">Siento que necesito aprender más sobre IA para no quedarme atrás</p>
+                                <div class="afirmacion-icons">
+                                    <span class="icon-camera-on">📹 Cámara ON</span>
+                                    <span class="icon-camera-off">🚫 Cámara OFF</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="afirmacion-card">
+                                <span class="afirmacion-number">Afirmación 6/7</span>
+                                <p class="afirmacion-text">Creo que la IA puede mejorar mis prácticas de enseñanza</p>
+                                <div class="afirmacion-icons">
+                                    <span class="icon-camera-on">📹 Cámara ON</span>
+                                    <span class="icon-camera-off">🚫 Cámara OFF</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="afirmacion-card">
+                                <span class="afirmacion-number">Afirmación 7/7</span>
+                                <p class="afirmacion-text">Me cuesta distinguir cuándo un texto fue escrito por IA</p>
+                                <div class="afirmacion-icons">
+                                    <span class="icon-camera-on">📹 Cámara ON</span>
+                                    <span class="icon-camera-off">🚫 Cámara OFF</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control prev" aria-label="Afirmación anterior">‹</button>
+                    <button class="carousel-control next" aria-label="Siguiente afirmación">›</button>
+                    <div class="carousel-indicators"></div>
+                </div>
+            </div>
+
+            <!-- Reflexión sobre la dinámica -->
+            <div class="card card-reflection">
+                <h3>💭 ¿Qué nos muestra este ejercicio?</h3>
+                <p>Esta diversidad es exactamente lo que necesitamos para construir una mirada crítica y fundamentada. No estamos aquí para convertirnos en fanáticos ni en detractores de la IA, sino para desarrollar <strong>CRITERIOS PEDAGÓGICOS FUNDAMENTADOS</strong> que nos permitan tomar decisiones reflexivas.</p>
+            </div>
+        </section>
+
+        <!-- MOMENTO 2: RECONOCER BIOGRAFÍAS -->
+        <section id="momento2" class="section-moment">
+            <div class="moment-header">
+                <h2>🗣️ Momento 2: Reconocer - Biografía tecnológica</h2>
+                <div class="timer" data-duration="900" data-moment="2">
+                    <div class="timer-display">15:00</div>
+                    <div class="timer-controls">
+                        <button class="btn-timer" data-action="start" aria-label="Iniciar cronómetro">▶️</button>
+                        <button class="btn-timer" data-action="pause" aria-label="Pausar cronómetro">⏸️</button>
+                        <button class="btn-timer" data-action="reset" aria-label="Reiniciar cronómetro">🔄</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-objective">
+                <p><strong>Objetivo:</strong> Recuperar experiencias personales y percepciones sobre IA, conectando con el Momento 1 de la Práctica 5.</p>
+            </div>
+
+            <!-- Reflexión inicial -->
+            <div class="card card-quote">
+                <blockquote>
+                    "Así como cada cámara se encendió o apagó recién, también nuestras experiencias con IA son diversas y únicas. Cada uno de nosotros tiene una <strong>BIOGRAFÍA TECNOLÓGICA</strong>: un recorrido personal con estas herramientas que está marcado por emociones, descubrimientos, frustraciones, sorpresas."
+                </blockquote>
+            </div>
+
+            <!-- Preguntas guía (flip cards) -->
+            <div class="card">
+                <h3>❓ Preguntas guía para la reflexión</h3>
+                <div class="flip-cards-container">
+                    <div class="flip-card" tabindex="0">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <p>¿Cuál fue tu primer contacto significativo con IA?</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>Puede ser ChatGPT, un asistente virtual, recomendaciones de Netflix, traductor automático, chatbot, reconocimiento facial, etc.</p>
+                                <p><em>Piensa en ese momento: ¿Dónde estabas? ¿Qué necesitabas? ¿Qué herramienta usaste?</em></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card" tabindex="0">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <p>¿Qué emoción predominó en ese momento?</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>Curiosidad, desconfianza, sorpresa, frustración, fascinación, miedo, entusiasmo, confusión...</p>
+                                <p><em>No hay emociones correctas o incorrectas. Todas son válidas y nos dicen algo importante sobre nuestra relación con la tecnología.</em></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card" tabindex="0">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <p>¿Qué ha cambiado desde entonces en tu percepción?</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>¿Sigues sintiendo lo mismo? ¿Tu perspectiva evolucionó? ¿Qué aprendiste en el camino?</p>
+                                <p><em>Esta reflexión sobre nuestro propio recorrido es el punto de partida para comprender cómo integramos tecnologías en educación.</em></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="flip-cards-hint">💡 <em>Haz clic en cada tarjeta para ver más detalles</em></p>
+            </div>
+
+            <!-- Ejemplos de biografías (acordeón) -->
+            <div class="card">
+                <h3>💬 Ejemplos de biografías tecnológicas de colegas</h3>
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">
+                            <span class="accordion-title">Juan Martín - "El chatbot municipal"</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Contexto:</strong> Hace 5-6 años, interacción con chatbot de municipio por una multa de tránsito</p>
+                            <p><strong>Emoción inicial:</strong> Sin expectativas, sin opciones</p>
+                            <p><strong>Resultado:</strong> Sorpresa positiva al resolverse</p>
+                            <p><strong>Reflexión:</strong> "Enojarse con un robot no tiene mucho sentido"</p>
+                            <p><strong>Aprendizaje:</strong> La resolución exitosa cambió su perspectiva de incredulidad a confianza</p>
+                            <p class="concepts-linked"><strong>Conceptos vinculados:</strong> <span class="badge badge-concept">IA estrecha</span> <span class="badge badge-concept">Mediación tecnológica</span> <span class="badge badge-concept">Solucionismo tecnológico</span></p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">
+                            <span class="accordion-title">María Eugenia - "El reloj que lee mis pensamientos"</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Contexto:</strong> Hace un par de años, reloj inteligente (Apple Watch con Siri) para uso deportivo</p>
+                            <p><strong>Emoción inicial:</strong> No es fanática de la tecnología, pero la incorpora sin resistencias</p>
+                            <p><strong>Resultado:</strong> Comodidad creciente</p>
+                            <p><strong>Reflexión:</strong> "La asistencia de Siri se volvió tan cómoda que ahora salgo de casa solo con el reloj (sin celular ni billetera)"</p>
+                            <p><strong>Aprendizaje:</strong> El reloj pasó de ser un dispositivo deportivo a ser un asistente integral</p>
+                            <p class="concepts-linked"><strong>Conceptos vinculados:</strong> <span class="badge badge-concept">Antropomorfización algorítmica</span> <span class="badge badge-concept">Dependencia tecnológica</span> <span class="badge badge-concept">Ecología de medios</span></p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">
+                            <span class="accordion-title">Andrea - "De la magia al asistente consciente"</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Contexto:</strong> Viaje al extranjero, no hablaba el idioma, necesitaba llegar a estación de tren</p>
+                            <p><strong>Emoción inicial:</strong> Estrés, pérdida, nerviosismo</p>
+                            <p><strong>Herramienta:</strong> Google Traductor (traducción bidireccional en tiempo real)</p>
+                            <p><strong>Resultado:</strong> Alivio, sorpresa, gratitud</p>
+                            <p><strong>Reflexión:</strong> "En ese momento lo vi como algo casi mágico. Ahora lo entiendo como herramienta poderosa que depende de cómo la usamos"</p>
+                            <p><strong>Aprendizaje:</strong> Ya no le da miedo, pero invita a reflexionar sobre "responsabilidad al usarla"</p>
+                            <p class="concepts-linked"><strong>Conceptos vinculados:</strong> <span class="badge badge-concept">Desmitificación de la IA</span> <span class="badge badge-concept">Alfabetización digital crítica</span> <span class="badge badge-concept">Humano en el bucle</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Patrones identificados -->
+            <div class="card collapsible">
+                <h3 class="card-title collapsible-trigger">
+                    🔍 Patrones transversales en las biografías
+                    <span class="collapsible-icon">+</span>
+                </h3>
+                <div class="card-content collapsible-content">
+                    <div class="patron-item">
+                        <h4>Patrón 1: Trayectoria emocional común</h4>
+                        <p><em>De la desconfianza/sorpresa a la naturalización</em></p>
+                        <ul>
+                            <li><strong>Juan Martín:</strong> Sin expectativas → Sorpresa positiva → Confianza</li>
+                            <li><strong>María Eugenia:</strong> Sin resistencias → Comodidad creciente → Dependencia naturalizada</li>
+                            <li><strong>Andrea:</strong> Estrés/miedo → Alivio/gratitud → Conciencia crítica</li>
+                        </ul>
+                        <p class="concept-key"><strong>Concepto clave: NATURALIZACIÓN TECNOLÓGICA</strong><br>
+                        Las tecnologías pasan de ser extraordinarias a invisibles en nuestra cotidianidad (Postman, 2006).</p>
+                    </div>
+                    <div class="patron-item">
+                        <h4>Patrón 2: Antropomorfización de la IA</h4>
+                        <p><em>Tendemos a atribuir cualidades humanas a los algoritmos</em></p>
+                        <ul>
+                            <li><strong>Juan Martín:</strong> "Enojarse con un robot no tiene sentido" (reconoce que no es humano, pero se refiere a él como agente)</li>
+                            <li><strong>María Eugenia:</strong> "Mi reloj leyó mis pensamientos" (atribuye intencionalidad y capacidad cognitiva)</li>
+                            <li><strong>Andrea:</strong> "Compañera", "asistente" (metáforas relacionales)</li>
+                        </ul>
+                        <p class="concept-key"><strong>Concepto clave: ANTROPOMORFIZACIÓN ALGORÍTMICA</strong><br>
+                        Atribuimos intencionalidad, comprensión y empatía a sistemas que solo ejecutan algoritmos (Turkle, 2011).</p>
+                    </div>
+                    <div class="patron-item">
+                        <h4>Patrón 3: De la "magia" a la comprensión</h4>
+                        <p><em>El tránsito de la fascinación a la comprensión crítica</em></p>
+                        <p>Andrea lo dice explícitamente: "En ese momento lo vi como algo casi mágico. Ahora lo entiendo como una herramienta poderosa"</p>
+                        <p class="concept-key"><strong>Concepto clave: DESMITIFICACIÓN DE LA IA</strong><br>
+                        "Descubrir el truco del mago no destruye la magia; la vuelve más humana" (Ferrante, 2022).<br>
+                        Comprender cómo funciona la IA (predicción estadística, no comprensión) nos permite usarla críticamente.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Preguntas provocadoras -->
+            <div class="card">
+                <h3>💭 Preguntas para reflexionar</h3>
+                <div class="provocative-questions">
+                    <div class="question-card">
+                        <p>María Eugenia dice que su reloj "leyó sus pensamientos". ¿Realmente el reloj piensa? ¿O predice patrones basándose en datos previos? ¿Qué diferencia hay y por qué importa en educación?</p>
+                    </div>
+                    <div class="question-card">
+                        <p>María Eugenia ya no sale de casa sin su reloj inteligente. ¿Qué capacidades hemos delegado en la tecnología? ¿Cómo evitamos que nuestros estudiantes desarrollen dependencia en lugar de autonomía?</p>
+                    </div>
+                    <div class="question-card">
+                        <p>Para Juan Martín, el chatbot evitó un conflicto humano. Para Andrea, el traductor facilitó una conexión humana genuina. ¿Cuándo la IA enriquece las relaciones y cuándo las empobrece? En educación, ¿queremos que la IA medie nuestra relación con los estudiantes?</p>
+                    </div>
+                    <div class="question-card">
+                        <p>Andrea dice "hay que usarla con conciencia". ¿Qué significa usar IA con conciencia en educación? ¿Quién es responsable cuando un estudiante usa ChatGPT para un trabajo?</p>
+                    </div>
+                    <div class="question-card">
+                        <p>Andrea pasó de ver la IA como "magia" a entenderla como "herramienta". ¿Qué cambia cuando desmitificamos la IA? ¿Perdemos algo o ganamos algo?</p>
+                    </div>
+                    <div class="question-card">
+                        <p>Como educadores, ¿en qué trayectoria queremos estar? ¿Queremos naturalizar acríticamente el uso de IA o desarrollar conciencia crítica? ¿Y nuestros estudiantes?</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conexión con marcos teóricos -->
+            <div class="card card-theory">
+                <h3>📚 Conexión con marcos teóricos</h3>
+                <p>Estas experiencias conectan con conceptos clave del libro <em>Conceptualizamos</em>:</p>
+                <ul class="theory-list">
+                    <li><strong>IA ESTRECHA:</strong> Todos los casos son IA especializada en tareas específicas</li>
+                    <li><strong>PREDICCIÓN VS. COMPRENSIÓN:</strong> El reloj no lee pensamientos, predice patrones</li>
+                    <li><strong>ALFABETIZACIÓN DIGITAL CRÍTICA:</strong> Pasar de la fascinación a la comprensión (Buckingham, 2008)</li>
+                    <li><strong>HUMANO EN EL BUCLE:</strong> La IA es un apoyo, no un sustituto de nuestra responsabilidad (UNESCO, 2021)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Los momentos 3, 4 y 5 continúan en el siguiente bloque debido a la extensión -->
+        <!-- Este es un punto de corte natural para el archivo -->
+        
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+        <!-- MOMENTO 3: CONCEPTUALIZAR JUGANDO -->
+        <section id="momento3" class="section-moment">
+            <div class="moment-header">
+                <h2>🎮 Momento 3: Conceptualizar jugando - Mitos y Verdades</h2>
+                <div class="timer" data-duration="1200" data-moment="3">
+                    <div class="timer-display">20:00</div>
+                    <div class="timer-controls">
+                        <button class="btn-timer" data-action="start" aria-label="Iniciar cronómetro">▶️</button>
+                        <button class="btn-timer" data-action="pause" aria-label="Pausar cronómetro">⏸️</button>
+                        <button class="btn-timer" data-action="reset" aria-label="Reiniciar cronómetro">🔄</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-objective">
+                <p><strong>Objetivo:</strong> Revisar y desmitificar ideas sobre IA desde el libro <em>Conceptualizamos</em>, especialmente del capítulo "Desmitificando la IA".</p>
+            </div>
+
+            <!-- Instrucciones del juego -->
+            <div class="card card-game">
+                <h3>🎮 Mitos y Verdades de la IA</h3>
+                <div class="game-instructions">
+                    <p><strong>¿Cómo funciona este juego?</strong></p>
+                    <ol>
+                        <li>Trabajaremos en grupos pequeños (salas de 5-6 personas)</li>
+                        <li>Cada grupo analizará 5 TARJETAS con afirmaciones sobre IA</li>
+                        <li>Para cada tarjeta, deben decidir colectivamente:
+                            <ul>
+                                <li>¿Es un MITO o una VERDAD?</li>
+                                <li>¿Por qué? (justificación en una frase breve)</li>
+                            </ul>
+                        </li>
+                        <li>Usarán como referencia el libro digital <em>Conceptualizamos</em></li>
+                        <li>Tiempo: 15 minutos</li>
+                        <li>Luego compartiremos en plenario las reflexiones más interesantes</li>
+                    </ol>
+                    <p class="game-goal"><em>Objetivo: Desmitificar la IA mediante el diálogo y la construcción colectiva de conocimiento.</em></p>
+                </div>
+            </div>
+
+            <!-- Tarjetas Mitos y Verdades -->
+            <div class="card">
+                <h3>🃏 Tarjetas para analizar</h3>
+                <p class="flip-cards-hint">💡 <em>Haz clic en cada tarjeta para ver la respuesta y justificación</em></p>
+                <div class="myths-truths-container">
+                    <div class="flip-card myth-truth-card" tabindex="0">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-number">Tarjeta 1</span>
+                                <p class="statement">"La IA entiende lo que dice y comprende el significado de las palabras."</p>
+                                <p class="question">❓ ¿MITO O VERDAD?</p>
+                            </div>
+                            <div class="flip-card-back myth">
+                                <span class="verdict">❌ MITO</span>
+                                <p class="explanation"><strong>La IA predice patrones estadísticos, no comprende significados.</strong></p>
+                                <p>Los modelos de lenguaje como ChatGPT funcionan prediciendo, palabra por palabra, cuál es la siguiente palabra más probable basándose en billones de textos previos. No tienen comprensión semántica ni conciencia del significado.</p>
+                                <p class="source">Como dice Ferrante (2022): "La IA no piensa, simula. No hay magia en su funcionamiento."</p>
+                                <p class="implication">Esto define tanto sus potencialidades como sus límites pedagógicos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card myth-truth-card" tabindex="0">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-number">Tarjeta 2</span>
+                                <p class="statement">"La IA predice la siguiente palabra más probable, pero no comprende el contexto."</p>
+                                <p class="question">❓ ¿MITO O VERDAD?</p>
+                            </div>
+                            <div class="flip-card-back truth">
+                                <span class="verdict">✅ VERDAD</span>
+                                <p class="explanation"><strong>Los LLMs (Large Language Models) funcionan por predicción estadística.</strong></p>
+                                <p>Imaginen que leyeron mil novelas policiales. Si les digo "El detective entró a la habitación oscura y encontró...", probablemente anticipen "un cadáver" o "una pista". No porque entiendan la trama, sino porque estadísticamente es lo más probable.</p>
+                                <p class="source">Así funciona ChatGPT: predice patrones, no comprende significados.</p>
+                                <p class="implication">Esta distinción es fundamental para entender cuándo y cómo usar IA en educación.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card myth-truth-card" tabindex="0">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-number">Tarjeta 3</span>
+                                <p class="statement">"Los modelos de IA no tienen sesgos porque son objetivos y matemáticos."</p>
+                                <p class="question">❓ ¿MITO O VERDAD?</p>
+                            </div>
+                            <div class="flip-card-back myth">
+                                <span class="verdict">❌ MITO</span>
+                                <p class="explanation"><strong>Los modelos reproducen los sesgos de los datos con los que fueron entrenados.</strong></p>
+                                <p>Si un modelo de IA se entrena con textos de internet que contienen sesgos de género, raza, clase social o culturales, el modelo reproducirá esos sesgos en sus respuestas.</p>
+                                <p class="source">La IA no es neutral ni objetiva. Como dice Postman (2006): "La tecnología no es ni buena ni mala, pero tampoco es neutral."</p>
+                                <p class="implication">Esto tiene implicaciones éticas fundamentales para su uso en educación.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card myth-truth-card" tabindex="0">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-number">Tarjeta 4</span>
+                                <p class="statement">"El docente será reemplazado por IA en los próximos años."</p>
+                                <p class="question">❓ ¿MITO O VERDAD?</p>
+                            </div>
+                            <div class="flip-card-back myth">
+                                <span class="verdict">❌ MITO</span>
+                                <p class="explanation"><strong>La IA no puede reemplazar la relación pedagógica, el juicio situado ni la responsabilidad ética.</strong></p>
+                                <p>La enseñanza no es solo transmisión de información. Implica: relación pedagógica (vínculo humano), juicio situado (decisiones contextualizadas), responsabilidad ética (compromiso con el aprendizaje), empatía y comprensión emocional, adaptación a la diversidad estudiantil.</p>
+                                <p class="source">Como dice Maggio (2018): "La incorporación genuina de tecnologías no surge de la fascinación, sino de la comprensión profunda de cómo pueden potenciar procesos de aprendizaje específicos."</p>
+                                <p class="implication">La IA puede amplificar nuestra acción pedagógica, no sustituirla.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card myth-truth-card" tabindex="0">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-number">Tarjeta 5</span>
+                                <p class="statement">"Usar IA en educación exige mantener al 'humano en el bucle' para validar y contextualizar."</p>
+                                <p class="question">❓ ¿MITO O VERDAD?</p>
+                            </div>
+                            <div class="flip-card-back truth">
+                                <span class="verdict">✅ VERDAD</span>
+                                <p class="explanation"><strong>La supervisión humana es fundamental (enfoque RTD: Responsable, Transparente, Documentado).</strong></p>
+                                <p>"Humano en el bucle" significa que: la IA no toma decisiones pedagógicas sola, requiere supervisión crítica constante, nosotros validamos, contextualizamos y enriquecemos sus aportes, mantenemos la responsabilidad sobre las decisiones educativas.</p>
+                                <p class="source">Como dice la UNESCO (2021), necesitamos un enfoque RTD: RESPONSABLE (¿Quién responde?), TRANSPARENTE (¿Cómo funciona?), DOCUMENTADO (¿Qué datos usa?).</p>
+                                <p class="implication">La IA es una herramienta poderosa, pero sin criterio pedagógico humano, puede hacer más daño que bien.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botón para conceptos clave -->
+            <button class="btn-floating" id="btn-conceptos" aria-label="Ver conceptos clave">
+                🔑 Conceptos clave
+            </button>
+
+            <!-- Síntesis conceptual -->
+            <div class="card card-synthesis">
+                <h3>💡 Síntesis conceptual</h3>
+                <p>Lo que están haciendo es exactamente lo que necesitamos como educadores: <strong>DESMITIFICAR LA IA</strong>.</p>
+                <p>Como dice el libro <em>Conceptualizamos</em>, no hay "magia" en su funcionamiento. La IA actual es:</p>
+                <ul>
+                    <li><strong>IA ESTRECHA:</strong> Especializada en tareas específicas</li>
+                    <li><strong>BASADA EN PREDICCIÓN ESTADÍSTICA:</strong> No comprende, predice patrones</li>
+                    <li><strong>REQUIERE HUMANO EN EL BUCLE:</strong> Supervisión crítica constante</li>
+                    <li><strong>REPRODUCE SESGOS:</strong> No es neutral ni objetiva</li>
+                </ul>
+                <p>Y aquí aparecen conceptos clave que usaremos todo el módulo:</p>
+                <ul>
+                    <li>Alfabetización algorítmica situada (Cobo & Morresi)</li>
+                    <li>Solucionismo tecnológico (Morozov)</li>
+                    <li>Enfoque RTD: Responsable, Transparente y Documentado (UNESCO)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- MOMENTO 4: EXPLORAR CREANDO AVATAR -->
+        <section id="momento4" class="section-moment">
+            <div class="moment-header">
+                <h2>🎨 Momento 4: Explorar - Creación del Avatar Digital</h2>
+                <div class="timer" data-duration="2100" data-moment="4">
+                    <div class="timer-display">35:00</div>
+                    <div class="timer-controls">
+                        <button class="btn-timer" data-action="start" aria-label="Iniciar cronómetro">▶️</button>
+                        <button class="btn-timer" data-action="pause" aria-label="Pausar cronómetro">⏸️</button>
+                        <button class="btn-timer" data-action="reset" aria-label="Reiniciar cronómetro">🔄</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-objective">
+                <p><strong>Objetivo:</strong> Experimentar con herramientas de IA generativa para crear el avatar digital, reflexionando sobre el proceso y las decisiones pedagógicas implicadas.</p>
+            </div>
+
+            <!-- Sentido pedagógico -->
+            <div class="card card-quote">
+                <h3>¿Por qué un avatar?</h3>
+                <p>Porque queremos que experimenten el proceso completo de creación con IA: desde la idea hasta el producto final, pasando por las iteraciones, los errores, los ajustes.</p>
+                <p class="highlight"><strong>EL PROCESO ES TAN IMPORTANTE COMO EL RESULTADO.</strong></p>
+                <p>Van a crear un avatar que los represente como estudiantes de este posgrado, con un video breve (30 segundos a 1 minuto) donde reflexionen sobre su recorrido y aprendizajes en este módulo.</p>
+            </div>
+
+            <!-- Wizard de 3 pasos -->
+            <div class="card wizard-container">
+                <h3>📋 Tutorial paso a paso</h3>
+                <div class="wizard">
+                    <div class="wizard-steps">
+                        <div class="wizard-step active" data-step="1">
+                            <span class="step-number">1</span>
+                            <span class="step-title">Pensar</span>
+                        </div>
+                        <div class="wizard-step" data-step="2">
+                            <span class="step-number">2</span>
+                            <span class="step-title">Crear</span>
+                        </div>
+                        <div class="wizard-step" data-step="3">
+                            <span class="step-number">3</span>
+                            <span class="step-title">Reflexionar</span>
+                        </div>
+                    </div>
+
+                    <!-- PASO 1 -->
+                    <div class="wizard-content active" data-content="1">
+                        <h4>⭐ PASO 1: PENSAR - Escribir el guion</h4>
+                        <p class="step-intro">Antes de usar cualquier herramienta, piensa: <strong>¿Qué quiero decir en mi video?</strong></p>
+                        <p>Este es el momento más importante del proceso. La IA solo ejecutará tus decisiones, pero el contenido, el mensaje, la reflexión... eso es tuyo.</p>
+                        
+                        <div class="guide-questions">
+                            <h5>Preguntas guía para el guion:</h5>
+                            <ul>
+                                <li>¿Qué aprendí en este módulo sobre IA?</li>
+                                <li>¿Cómo cambió mi perspectiva inicial sobre IA en educación?</li>
+                                <li>¿Qué desafío identifico para mi práctica docente?</li>
+                                <li>¿Qué me sorprendió del proceso de aprender sobre IA?</li>
+                                <li>¿Qué pregunta me sigue resonando?</li>
+                            </ul>
+                        </div>
+
+                        <div class="recommendations">
+                            <h5>Recomendaciones:</h5>
+                            <ul>
+                                <li>Escribe 3-5 oraciones</li>
+                                <li>No más de 150 palabras</li>
+                                <li>Que sea genuino, personal, reflexivo</li>
+                                <li>Usa primera persona</li>
+                                <li>Conecta con tu experiencia concreta</li>
+                            </ul>
+                        </div>
+
+                        <div class="text-area-container">
+                            <label for="guion-textarea">Escribe tu guion aquí:</label>
+                            <textarea id="guion-textarea" rows="8" placeholder="Ejemplo: En este módulo aprendí que la IA no es magia, sino matemática. Al principio me fascinaba, pero ahora desarrollo una mirada más crítica..."></textarea>
+                            <div class="word-counter">
+                                <span id="word-count">0</span> / 150 palabras
+                            </div>
+                        </div>
+
+                        <button class="btn-secondary" onclick="saveGuion()">💾 Guardar guion</button>
+                        <button class="btn-primary" onclick="nextStep(2)">Continuar al Paso 2 →</button>
+                    </div>
+
+                    <!-- PASO 2 -->
+                    <div class="wizard-content" data-content="2">
+                        <h4>🎬 PASO 2: CREAR - Usar herramienta de IA para generar el avatar</h4>
+                        <p class="step-intro">Ahora vamos a usar herramientas de creación de avatares parlantes. Te ofrecemos <strong>3 OPCIONES</strong> y tú eliges la que prefieras o la que te funcione mejor.</p>
+
+                        <div class="tabs">
+                            <div class="tab-buttons">
+                                <button class="tab-button active" data-tab="vidnoz">Vidnoz AI ⭐</button>
+                                <button class="tab-button" data-tab="heygen">HeyGen</button>
+                                <button class="tab-button" data-tab="did">D-ID</button>
+                            </div>
+
+                            <!-- TAB VIDNOZ -->
+                            <div class="tab-content active" data-tab-content="vidnoz">
+                                <div class="tool-header">
+                                    <h5>Vidnoz AI</h5>
+                                    <span class="badge badge-recommended">⭐ Recomendada - más simple</span>
+                                </div>
+                                <div class="tool-features">
+                                    <p><strong>Características:</strong></p>
+                                    <ul>
+                                        <li>✅ Versión gratuita generosa</li>
+                                        <li>✅ Interfaz en español</li>
+                                        <li>✅ Avatares prediseñados + opción de subir foto propia</li>
+                                        <li>✅ Voces en español de buena calidad</li>
+                                        <li>✅ Proceso rápido (1-2 minutos)</li>
+                                    </ul>
+                                </div>
+                                <a href="https://www.vidnoz.com/" target="_blank" rel="noopener noreferrer" class="btn-primary btn-tool">Ir a Vidnoz AI →</a>
+                                
+                                <div class="tutorial">
+                                    <h6>Tutorial paso a paso:</h6>
+                                    <ol class="tutorial-steps">
+                                        <li><strong>Crear cuenta:</strong> Ir a vidnoz.com, hacer clic en "Registrarse" o usar cuenta de Google</li>
+                                        <li><strong>Elegir avatar:</strong> Hacer clic en "Crear video con avatar", explorar la galería y seleccionar el que más te represente (o subir foto propia)</li>
+                                        <li><strong>Escribir el texto:</strong> Pegar el guion que escribiste en el Paso 1, verificar que no supere 150 palabras</li>
+                                        <li><strong>Elegir voz:</strong> Hacer clic en "Seleccionar voz", filtrar por idioma Español, probar 2-3 voces diferentes</li>
+                                        <li><strong>Generar video:</strong> Hacer clic en "Generar", esperar 1-2 minutos</li>
+                                        <li><strong>Descargar:</strong> Hacer clic en "Descargar" y guardar el archivo MP4</li>
+                                    </ol>
+                                    <p class="tutorial-tip">💡 <strong>Consejos:</strong> Si la primera versión no te convence, puedes cambiar la voz y regenerar. La sincronización labial es automática.</p>
+                                </div>
+                            </div>
+
+                            <!-- TAB HEYGEN -->
+                            <div class="tab-content" data-tab-content="heygen">
+                                <div class="tool-header">
+                                    <h5>HeyGen</h5>
+                                </div>
+                                <div class="tool-features">
+                                    <p><strong>Características:</strong></p>
+                                    <ul>
+                                        <li>✅ Avatares muy realistas</li>
+                                        <li>✅ Sincronización labial excelente</li>
+                                        <li>⚠️ Versión gratuita limitada (1 minuto)</li>
+                                        <li>⚠️ Interfaz en inglés</li>
+                                    </ul>
+                                </div>
+                                <a href="https://www.heygen.com/" target="_blank" rel="noopener noreferrer" class="btn-primary btn-tool">Ir a HeyGen →</a>
+                                
+                                <div class="tutorial">
+                                    <h6>Tutorial paso a paso:</h6>
+                                    <ol class="tutorial-steps">
+                                        <li><strong>Crear cuenta:</strong> Ir a heygen.com, hacer clic en "Get started for free", usar cuenta de Google</li>
+                                        <li><strong>Elegir avatar:</strong> Hacer clic en "Create video", seleccionar "Avatar" en el menú lateral, explorar la galería</li>
+                                        <li><strong>Escribir el texto:</strong> En el panel derecho, pegar tu guion (máximo 1 minuto en versión gratuita)</li>
+                                        <li><strong>Elegir voz:</strong> Hacer clic en "Voice", filtrar por idioma Spanish, probar diferentes voces</li>
+                                        <li><strong>Generar video:</strong> Hacer clic en "Submit", esperar 2-3 minutos</li>
+                                        <li><strong>Descargar:</strong> Ir a "My videos", hacer clic en el video generado, botón "Download"</li>
+                                    </ol>
+                                    <p class="tutorial-tip">⚠️ <strong>Nota:</strong> La versión gratuita permite 1 video de hasta 1 minuto. Si necesitas regenerar, deberás crear otra cuenta.</p>
+                                </div>
+                            </div>
+
+                            <!-- TAB D-ID -->
+                            <div class="tab-content" data-tab-content="did">
+                                <div class="tool-header">
+                                    <h5>D-ID</h5>
+                                </div>
+                                <div class="tool-features">
+                                    <p><strong>Características:</strong></p>
+                                    <ul>
+                                        <li>✅ Buena calidad de sincronización labial</li>
+                                        <li>✅ Versión gratuita disponible</li>
+                                        <li>✅ Proceso simple</li>
+                                        <li>⚠️ Menos avatares prediseñados</li>
+                                    </ul>
+                                </div>
+                                <a href="https://www.d-id.com/" target="_blank" rel="noopener noreferrer" class="btn-primary btn-tool">Ir a D-ID →</a>
+                                
+                                <div class="tutorial">
+                                    <h6>Tutorial paso a paso:</h6>
+                                    <ol class="tutorial-steps">
+                                        <li><strong>Crear cuenta:</strong> Ir a d-id.com, hacer clic en "Try for free", usar cuenta de Google o email</li>
+                                        <li><strong>Elegir imagen:</strong> Hacer clic en "Create video", seleccionar un avatar prediseñado o subir una foto propia</li>
+                                        <li><strong>Escribir el texto:</strong> En el campo "Script", pegar tu guion</li>
+                                        <li><strong>Elegir voz:</strong> Hacer clic en "Voice", seleccionar idioma Spanish, elegir voz y probar con "Preview"</li>
+                                        <li><strong>Generar video:</strong> Hacer clic en "Generate video", esperar 1-2 minutos</li>
+                                        <li><strong>Descargar:</strong> Botón "Download" y guardar en tu computadora</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comparison-table">
+                            <h6>Comparación rápida de las 3 herramientas:</h6>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Característica</th>
+                                        <th>Vidnoz</th>
+                                        <th>HeyGen</th>
+                                        <th>D-ID</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Facilidad de uso</td>
+                                        <td>⭐⭐⭐⭐⭐</td>
+                                        <td>⭐⭐⭐⭐</td>
+                                        <td>⭐⭐⭐⭐</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Calidad de avatares</td>
+                                        <td>⭐⭐⭐⭐</td>
+                                        <td>⭐⭐⭐⭐⭐</td>
+                                        <td>⭐⭐⭐</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Versión gratuita</td>
+                                        <td>⭐⭐⭐⭐⭐</td>
+                                        <td>⭐⭐⭐</td>
+                                        <td>⭐⭐⭐⭐</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Interfaz en español</td>
+                                        <td>✅</td>
+                                        <td>❌</td>
+                                        <td>❌</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Voces en español</td>
+                                        <td>⭐⭐⭐⭐⭐</td>
+                                        <td>⭐⭐⭐⭐</td>
+                                        <td>⭐⭐⭐⭐</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <p class="recommendation"><strong>Recomendación:</strong> Si es tu primera vez, empieza con <strong>Vidnoz</strong>. Si no te funciona, prueba con <strong>D-ID</strong>. Si quieres máxima calidad y no te importa el inglés, usa <strong>HeyGen</strong>.</p>
+                        </div>
+
+                        <button class="btn-secondary" onclick="prevStep(1)">← Volver al Paso 1</button>
+                        <button class="btn-primary" onclick="nextStep(3)">Continuar al Paso 3 →</button>
+                    </div>
+
+                    <!-- PASO 3 -->
+                    <div class="wizard-content" data-content="3">
+                        <h4>💭 PASO 3: REFLEXIONAR - Registrar el proceso</h4>
+                        <p class="step-intro">Mientras creas, o al finalizar, reflexiona sobre el proceso:</p>
+                        <p class="highlight">Este registro es tan importante como el avatar mismo. Nos interesa que tomes conciencia de las decisiones que tomaste y del rol que jugó la IA en el proceso.</p>
+
+                        <form id="reflection-form" class="reflection-form">
+                            <div class="form-group">
+                                <label for="iterations">¿Cuántas iteraciones necesitaste?</label>
+                                <p class="form-hint">(¿Generaste el video una sola vez o tuviste que regenerarlo varias veces?)</p>
+                                <textarea id="iterations" rows="3"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="decisions">¿Qué decisiones tomaste durante el proceso?</label>
+                                <p class="form-hint">(Ejemplo: elegir avatar, seleccionar voz, ajustar texto, cambiar velocidad, etc.)</p>
+                                <textarea id="decisions" rows="4"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="worked">¿Qué funcionó bien y qué no funcionó?</label>
+                                <p class="form-hint">(Dificultades técnicas, sorpresas positivas, frustraciones, etc.)</p>
+                                <textarea id="worked" rows="4"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="roles">¿Qué rol tuvo la IA y qué rol tuviste tú?</label>
+                                <p class="form-hint">(¿Quién decidió qué? ¿Dónde estuvo tu agencia humana?)</p>
+                                <textarea id="roles" rows="4"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="learned">¿Qué aprendiste sobre la IA en este proceso de creación?</label>
+                                <textarea id="learned" rows="4"></textarea>
+                            </div>
+
+                            <button type="button" class="btn-secondary" onclick="saveReflection()">💾 Guardar reflexión</button>
+                        </form>
+
+                        <p class="note"><strong>Nota importante:</strong> Esta reflexión será parte de tu producción para el texto paralelo de la Práctica 5.</p>
+
+                        <button class="btn-secondary" onclick="prevStep(2)">← Volver al Paso 2</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Concepto Humano en el bucle -->
+            <div class="card card-concept">
+                <h3>👤 Concepto clave: Humano en el bucle</h3>
+                <p>Lo que están experimentando es exactamente el concepto de <strong>"HUMANO EN EL BUCLE"</strong>.</p>
+                <p>La IA no creó sola el avatar. Ustedes decidieron:</p>
+                <ul>
+                    <li><strong>QUÉ DECIR</strong> (contenido)</li>
+                    <li><strong>CÓMO DECIRLO</strong> (tono)</li>
+                    <li><strong>QUÉ IMAGEN USAR</strong> (identidad)</li>
+                    <li><strong>QUÉ VOZ ELEGIR</strong> (estética)</li>
+                    <li><strong>CUÁNDO ITERAR Y AJUSTAR</strong> (criterio)</li>
+                </ul>
+                <p>La IA solo ejecutó sus decisiones pedagógicas y creativas.</p>
+                <blockquote class="quote-author">
+                    "La inteligencia de las máquinas es una simulación; la agencia humana implica intención, ética y responsabilidad."
+                    <cite>— Ferrarelli (2024)</cite>
+                </blockquote>
+            </div>
+
+            <!-- FAQs -->
+            <div class="card">
+                <h3>💬 Preguntas frecuentes y solución de problemas</h3>
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">
+                            <span class="accordion-title">No puedo crear cuenta en ninguna herramienta</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Solución:</strong></p>
+                            <ul>
+                                <li>Verifica tu conexión a internet</li>
+                                <li>Intenta con otra herramienta (si Vidnoz no funciona, prueba D-ID)</li>
+                                <li>Usa tu cuenta de Google para registro más rápido</li>
+                                <li>Verifica que tu email no esté ya registrado</li>
+                                <li>Si persiste el problema, pide ayuda en el chat de Meet</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">
+                            <span class="accordion-title">El video tarda mucho en generarse</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Solución:</strong></p>
+                            <ul>
+                                <li>Es normal que tarde 1-3 minutos</li>
+                                <li>No cierres la ventana mientras se genera</li>
+                                <li>Si tarda más de 5 minutos, refresca la página e intenta nuevamente</li>
+                                <li>Verifica que tu conexión a internet sea estable</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">
+                            <span class="accordion-title">La voz del avatar no me gusta</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Solución:</strong></p>
+                            <ul>
+                                <li>Puedes regenerar el video con otra voz</li>
+                                <li>Prueba 2-3 voces diferentes antes de decidir</li>
+                                <li>Ajusta la velocidad si la voz es muy rápida o muy lenta</li>
+                                <li>Recuerda: la versión gratuita permite regenerar varias veces</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">
+                            <span class="accordion-title">El avatar no sincroniza bien los labios</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Solución:</strong></p>
+                            <ul>
+                                <li>Esto puede pasar si el texto tiene errores de puntuación</li>
+                                <li>Revisa que el texto esté bien escrito</li>
+                                <li>Verifica que elegiste el idioma correcto (Español)</li>
+                                <li>Si persiste, prueba con otra herramienta (HeyGen tiene mejor sincronización)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">
+                            <span class="accordion-title">No termino en el tiempo del encuentro</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Solución:</strong></p>
+                            <ul>
+                                <li>¡No te preocupes! Es completamente normal</li>
+                                <li>Lo importante es que hayas empezado el proceso</li>
+                                <li>Puedes finalizar después del encuentro</li>
+                                <li>Tendrás acompañamiento asincrónico para completarlo</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">
+                            <span class="accordion-title">¿Puedo usar mi propia voz en lugar de voz sintetizada?</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p><strong>Solución:</strong></p>
+                            <ul>
+                                <li>Sí, algunas herramientas permiten subir audio propio</li>
+                                <li>Pero el objetivo pedagógico es experimentar con IA generativa</li>
+                                <li>Te recomendamos usar voz sintetizada para esta actividad</li>
+                                <li>Si prefieres tu voz, puedes grabar un video simple con tu celular</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mensaje de cierre -->
+            <div class="card card-closing">
+                <p>No se preocupen si no terminan en el tiempo del encuentro. Lo importante es que empiecen el proceso y que experimenten.</p>
+                <p>Después pueden finalizarlo con nuestro acompañamiento.</p>
+                <p class="highlight">Recuerden: <strong>EL PROCESO ES TAN IMPORTANTE COMO EL RESULTADO.</strong></p>
+                <p>Lo que importa no es la perfección técnica del avatar, sino la reflexión sobre:</p>
+                <ul>
+                    <li>¿Qué decisiones tomé?</li>
+                    <li>¿Qué rol tuvo la IA?</li>
+                    <li>¿Qué aprendí sobre la IA en este proceso?</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- MOMENTO 5: CIERRE REFLEXIVO -->
+        <section id="momento5" class="section-moment">
+            <div class="moment-header">
+                <h2>💭 Momento 5: Cierre reflexivo y proyección</h2>
+                <div class="timer" data-duration="600" data-moment="5">
+                    <div class="timer-display">10:00</div>
+                    <div class="timer-controls">
+                        <button class="btn-timer" data-action="start" aria-label="Iniciar cronómetro">▶️</button>
+                        <button class="btn-timer" data-action="pause" aria-label="Pausar cronómetro">⏸️</button>
+                        <button class="btn-timer" data-action="reset" aria-label="Reiniciar cronómetro">🔄</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-objective">
+                <p><strong>Objetivo:</strong> Sintetizar aprendizajes del encuentro, vincular con la Práctica 6 y generar compromiso con la continuidad.</p>
+            </div>
+
+            <!-- Dinámica Palabra síntesis -->
+            <div class="card card-dynamic">
+                <h3>💬 Dinámica "Palabra síntesis"</h3>
+                <p>Vamos a cerrar este encuentro con una dinámica breve.</p>
+                <p class="instruction"><strong>Escribe en el chat UNA PALABRA que resuma lo que aprendiste o sentiste hoy.</strong></p>
+                <p>Puede ser una emoción, un concepto, una sensación, un aprendizaje...</p>
+                
+                <div class="word-cloud">
+                    <span class="word">Experimentación</span>
+                    <span class="word">Criterio</span>
+                    <span class="word">Reflexión</span>
+                    <span class="word">Humanidad</span>
+                    <span class="word">Complejidad</span>
+                    <span class="word">Agencia</span>
+                    <span class="word">Responsabilidad</span>
+                    <span class="word">Curiosidad</span>
+                    <span class="word">Desmitificación</span>
+                    <span class="word">Proceso</span>
+                    <span class="word">Conciencia</span>
+                    <span class="word">Creatividad</span>
+                </div>
+
+                <p class="reflection-text">Estas palabras nos dicen mucho sobre el recorrido que hicimos juntos. Pasamos de la sorpresa inicial ("Cámaras que piensan") a la comprensión conceptual ("Mitos y verdades") y finalmente a la experimentación práctica (creación del avatar). Ese tránsito de la fascinación a la comprensión crítica es exactamente lo que buscamos en este módulo.</p>
+            </div>
+
+            <!-- 3 Ideas clave -->
+            <div class="key-ideas">
+                <h3>💡 3 Ideas clave del encuentro</h3>
+                <div class="ideas-grid">
+                    <div class="idea-card">
+                        <div class="idea-icon">🧮</div>
+                        <h4>La IA no es magia, es matemática</h4>
+                        <p>La IA funciona por <strong>PREDICCIÓN ESTADÍSTICA</strong>, no por comprensión.</p>
+                        <p>Cuando un estudiante usa ChatGPT, no está dialogando con una entidad que "entiende", sino con un predictor de patrones entrenado con billones de palabras.</p>
+                        <p>Comprender esto define tanto las potencialidades como los límites de la IA en educación.</p>
+                        <p class="quote-small">Como dice Ferrante (2022): "No hay magia en su funcionamiento. La IA no piensa, simula."</p>
+                    </div>
+                    <div class="idea-card">
+                        <div class="idea-icon">👤</div>
+                        <h4>Humano en el bucle siempre</h4>
+                        <p>La IA no sustituye el juicio pedagógico, lo <strong>AMPLIFICA</strong>.</p>
+                        <p>Nosotros seguimos siendo los responsables de las decisiones educativas.</p>
+                        <p>Como vimos en el proceso de crear el avatar: la IA ejecuta, pero nosotros decidimos: qué decir (contenido), cómo decirlo (tono), qué imagen usar (identidad), cuándo iterar (criterio).</p>
+                        <p class="quote-small">La agencia humana implica intención, ética y responsabilidad (Ferrarelli, 2024).</p>
+                    </div>
+                    <div class="idea-card">
+                        <div class="idea-icon">🎯</div>
+                        <h4>Criterios pedagógicos antes que herramientas</h4>
+                        <p>No se trata de usar IA porque está de moda, sino de preguntarnos:</p>
+                        <p class="highlight-question">¿CUÁNDO, CÓMO Y POR QUÉ puede enriquecer el aprendizaje de nuestros estudiantes?</p>
+                        <p>Esa pregunta solo podemos responderla nosotros, con los marcos teóricos que hemos construido en todo el módulo: Diversidad estudiantil (Práctica 1), Ecología de medios (Práctica 2), Teorías del aprendizaje (Práctica 3), Funciones ejecutivas (Práctica 4), IA en educación (Práctica 5).</p>
+                        <p class="quote-small">Como dice Maggio (2018): "La incorporación genuina de tecnologías no surge de la fascinación por las herramientas, sino de la comprensión profunda de cómo estas pueden potenciar procesos de aprendizaje específicos."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cita de cierre -->
+            <div class="card card-quote-final">
+                <blockquote class="quote-large">
+                    "Descubrir el truco del mago no destruye la magia; la vuelve más humana."
+                    <cite>— Ferrante (2022)</cite>
+                </blockquote>
+                <p class="quote-reflection">Hoy descubrimos algunos "trucos" de la IA: cómo funciona, qué puede y qué no puede hacer. Y lejos de desilusionarnos, esto nos permite usarla de manera más <strong>HUMANA, CRÍTICA Y RESPONSABLE</strong>. Ese es el camino que seguiremos en la Práctica 6.</p>
+            </div>
+
+            <!-- Próximos pasos -->
+            <div class="card">
+                <h3>📋 Próximos pasos - Práctica 5</h3>
+                <p><strong>Para esta semana:</strong></p>
+                <div class="checklist">
+                    <label class="checklist-item">
+                        <input type="checkbox">
+                        <span><strong>Finalizar el avatar</strong> (si no lo terminaste hoy) y subirlo al muro colaborativo</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox">
+                        <span><strong>Completar el Momento 2:</strong> Escuchar voces estudiantiles (Indagación breve con tus estudiantes sobre cómo usan IA)</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox">
+                        <span><strong>Reflexionar sobre el proceso de creación</strong> para el texto paralelo (Usa las preguntas del Paso 3)</span>
+                    </label>
+                </div>
+
+                <h4>Producción para el texto paralelo:</h4>
+                <p>El texto paralelo de la Práctica 5 debe incluir reflexiones sobre:</p>
+                <ol>
+                    <li><strong>Biografía tecnológica</strong> (Momento 1): Tu experiencia personal con IA</li>
+                    <li><strong>Síntesis de voces estudiantiles</strong> (Momento 2): ¿Qué descubriste sobre cómo tus estudiantes usan IA?</li>
+                    <li><strong>Análisis crítico de conceptos clave</strong> (Momento 3): ¿Qué mitos desmitificaste? ¿Qué conceptos te resultaron más desafiantes?</li>
+                    <li><strong>Reflexión sobre el proceso de creación del avatar</strong> (Momento 4): Decisiones, iteraciones, aprendizajes, rol de la IA vs. tu rol</li>
+                </ol>
+            </div>
+
+            <!-- Anticipación Práctica 6 -->
+            <div class="card card-preview">
+                <h3>🔜 PRÁCTICA 6: Mediación pedagógica y tecnologías</h3>
+                <p>En la próxima práctica trabajaremos sobre <strong>IA aplicada a nuestras prácticas pedagógicas específicas</strong>.</p>
+                <p>Integraremos todos los aprendizajes del módulo en una propuesta concreta para nuestros contextos de enseñanza.</p>
+                <p>Será una práctica más extensa (3 semanas) donde construiremos:</p>
+                <ul>
+                    <li>Un ecosistema digital personal de IA</li>
+                    <li>Un análisis crítico de nuestras prácticas pedagógicas</li>
+                    <li>Una propuesta de integración fundamentada</li>
+                    <li>Una síntesis final del módulo completo</li>
+                </ul>
+            </div>
+
+            <!-- Próximo sincrónico -->
+            <div class="card card-next-meeting">
+                <h3>📅 Próximo encuentro sincrónico:</h3>
+                <div class="meeting-info">
+                    <p class="meeting-date">Jueves 14 de noviembre de 2025</p>
+                    <p class="meeting-time">18:00 horas</p>
+                    <p class="meeting-topic">Trabajaremos sobre la Práctica 6</p>
+                    <a href="https://bit.ly/esdu-meet" target="_blank" rel="noopener noreferrer" class="btn-primary">🔗 Mismo enlace: bit.ly/esdu-meet</a>
+                </div>
+            </div>
+
+            <!-- Recursos disponibles -->
+            <div class="card">
+                <h3>📚 Recursos disponibles:</h3>
+                <div class="resources-grid">
+                    <div class="resource-item">
+                        <span class="resource-icon">🎥</span>
+                        <strong>Grabación de este encuentro</strong>
+                        <p>Disponible mañana en el campus</p>
+                    </div>
+                    <div class="resource-item">
+                        <span class="resource-icon">📖</span>
+                        <strong>Libro digital "Conceptualizamos"</strong>
+                        <p>Disponible en el campus</p>
+                    </div>
+                    <div class="resource-item">
+                        <span class="resource-icon">💬</span>
+                        <strong>Foro de dudas y consultas</strong>
+                        <p>Disponible 24/7</p>
+                    </div>
+                    <div class="resource-item">
+                        <span class="resource-icon">📱</span>
+                        <strong>Grupo de WhatsApp</strong>
+                        <p>Para consultas rápidas</p>
+                    </div>
+                    <div class="resource-item">
+                        <span class="resource-icon">👥</span>
+                        <strong>Tutorías</strong>
+                        <p>Disponibles por solicitud</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mensaje final -->
+            <div class="card card-final-message">
+                <p>Gracias por su participación activa, por sus preguntas, por su apertura a experimentar.</p>
+                <p>Lo que están haciendo es valiente: están aprendiendo sobre tecnologías emergentes mientras las cuestionan críticamente.</p>
+                <p>Eso es exactamente lo que necesitamos como educadores del siglo XXI.</p>
+                <p class="farewell"><strong>Nos vemos en el próximo encuentro.</strong></p>
+                <p class="farewell">¡Que tengan una excelente semana!</p>
+                <p class="signature">— Equipo docente<br>Especialización en Docencia Universitaria</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL CONCEPTOS CLAVE -->
+    <div class="modal" id="modal-conceptos" aria-hidden="true">
+        <div class="modal-overlay" onclick="closeModal('modal-conceptos')"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-conceptos')" aria-label="Cerrar modal">×</button>
+            <h2>🔑 Conceptos clave del juego</h2>
+            <div class="concepts-list">
+                <div class="concept-item">
+                    <h3>IA ESTRECHA (Narrow AI)</h3>
+                    <p><strong>Definición:</strong> Sistemas especializados en tareas específicas. No poseen conciencia ni comprensión general.</p>
+                    <p><strong>Ejemplo:</strong> ChatGPT es brillante procesando lenguaje, pero no puede conducir un auto. DALL-E crea imágenes, pero no resuelve ecuaciones.</p>
+                    <p><strong>Implicación pedagógica:</strong> Debemos conocer las capacidades y límites específicos de cada herramienta de IA que usamos en educación.</p>
+                    <p class="concept-source"><em>Fuente: Ferrante (2022), Russell & Norvig (2020)</em></p>
+                </div>
+                <div class="concept-item">
+                    <h3>PREDICCIÓN ESTADÍSTICA</h3>
+                    <p><strong>Definición:</strong> Los modelos de IA generativa predicen la siguiente palabra/píxel más probable basándose en patrones estadísticos de datos previos.</p>
+                    <p><strong>Analogía:</strong> Como predecir el final de una frase después de leer mil libros del mismo género.</p>
+                    <p><strong>Implicación pedagógica:</strong> La IA no "entiende" contenidos, por eso puede generar respuestas coherentes pero incorrectas (alucinaciones).</p>
+                    <p class="concept-source"><em>Fuente: Mollick & Mollick (2023)</em></p>
+                </div>
+                <div class="concept-item">
+                    <h3>ALFABETIZACIÓN DIGITAL CRÍTICA</h3>
+                    <p><strong>Definición:</strong> La capacidad de comprender, evaluar y usar reflexivamente las tecnologías digitales.</p>
+                    <p>No se trata solo de saber usar herramientas, sino de:</p>
+                    <ul>
+                        <li>Comprender cómo funcionan</li>
+                        <li>Evaluar sus potencialidades y límites</li>
+                        <li>Usar con criterio pedagógico fundamentado</li>
+                        <li>Cuestionar sus implicaciones éticas y sociales</li>
+                    </ul>
+                    <p><strong>Implicación pedagógica:</strong> Nuestro rol como educadores es desarrollar esta alfabetización en nosotros y en nuestros estudiantes.</p>
+                    <p class="concept-source"><em>Fuente: Buckingham (2008)</em></p>
+                </div>
+                <div class="concept-item">
+                    <h3>HUMANO EN EL BUCLE</h3>
+                    <p><strong>Definición:</strong> La IA requiere supervisión, validación y responsabilidad humana constante.</p>
+                    <p>Significa que:</p>
+                    <ul>
+                        <li>La IA no sustituye el juicio pedagógico, lo amplifica</li>
+                        <li>Nosotros seguimos siendo responsables de las decisiones educativas</li>
+                        <li>Debemos validar, contextualizar y enriquecer los aportes de la IA</li>
+                    </ul>
+                    <p><strong>Implicación pedagógica:</strong> Cuando usamos IA en educación, no delegamos nuestra responsabilidad pedagógica, la ejercemos con nuevas herramientas.</p>
+                    <p class="concept-source"><em>Fuente: UNESCO (2021), Ferrarelli (2024)</em></p>
+                </div>
+                <div class="concept-item">
+                    <h3>ENFOQUE RTD (Responsable, Transparente, Documentado)</h3>
+                    <p><strong>Definición:</strong> Marco ético propuesto por UNESCO para el uso de IA en educación.</p>
+                    <p><strong>RESPONSABLE:</strong> ¿Quién responde por las decisiones tomadas con IA?</p>
+                    <p><strong>TRANSPARENTE:</strong> ¿Cómo funciona el algoritmo? ¿Qué criterios usa?</p>
+                    <p><strong>DOCUMENTADO:</strong> ¿Qué datos usa? ¿Cómo se registra el proceso?</p>
+                    <p><strong>Implicación pedagógica:</strong> Cuando integramos IA en nuestras prácticas, debemos preguntarnos estas tres dimensiones.</p>
+                    <p class="concept-source"><em>Fuente: UNESCO (2021)</em></p>
+                </div>
+                <div class="concept-item">
+                    <h3>SOLUCIONISMO TECNOLÓGICO</h3>
+                    <p><strong>Definición:</strong> La creencia de que toda problemática humana puede resolverse con tecnología.</p>
+                    <p><strong>Advertencia:</strong> No todo problema educativo se resuelve con IA. Algunos requieren: diálogo humano, relación pedagógica, comprensión emocional, decisiones éticas situadas.</p>
+                    <p><strong>Implicación pedagógica:</strong> Debemos preguntarnos: ¿Cuándo la IA enriquece el aprendizaje y cuándo lo empobrece?</p>
+                    <p class="concept-source"><em>Fuente: Morozov (2015)</em></p>
+                </div>
+                <div class="concept-item">
+                    <h3>ECOLOGÍA DE MEDIOS</h3>
+                    <p><strong>Definición:</strong> Las tecnologías no son herramientas aisladas, sino parte de ecosistemas complejos que modifican todo nuestro entorno.</p>
+                    <p><strong>Ejemplo:</strong> Un reloj inteligente no funciona solo, está conectado a un ecosistema (celular, apps, servicios de pago, mapas, música).</p>
+                    <p><strong>Implicación pedagógica:</strong> Cuando integramos IA en educación, no agregamos solo una herramienta, modificamos toda la ecología del aula.</p>
+                    <p class="concept-source"><em>Fuente: Postman (2006)</em></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <p><strong>Especialización en Docencia Universitaria - UNCuyo - Cohorte 29</strong></p>
+                <p>Módulo 2: El aprendizaje en la universidad</p>
+            </div>
+            <div class="footer-date">
+                <p>Viernes 31 de octubre de 2025 - 18:00 hs</p>
+            </div>
+            <div class="footer-links">
+                <span>Foro</span>
+                <span>|</span>
+                <span>WhatsApp</span>
+                <span>|</span>
+                <span>Campus</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

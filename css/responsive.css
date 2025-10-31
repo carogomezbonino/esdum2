@@ -1,0 +1,488 @@
+/* ============================================
+   ENCUENTRO SINCRÓNICO ESDU - ESTILOS RESPONSIVE
+   ============================================ */
+
+/* TABLET (max-width: 1024px) */
+@media (max-width: 1024px) {
+    :root {
+        --sidebar-width: 250px;
+        --header-height: 70px;
+    }
+    
+    .header-info h1 {
+        font-size: var(--font-size-lg);
+    }
+    
+    .header-info p {
+        font-size: var(--font-size-xs);
+    }
+    
+    .countdown-main {
+        display: none;
+    }
+    
+    .timeline::before {
+        left: 30px;
+    }
+    
+    .timeline-item {
+        flex-direction: row !important;
+    }
+    
+    .timeline-marker {
+        left: 30px;
+        transform: translateX(-50%);
+    }
+    
+    .timeline-content {
+        margin-left: 80px !important;
+        margin-right: 0 !important;
+    }
+    
+    .flip-cards-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .myths-truths-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MOBILE (max-width: 768px) */
+@media (max-width: 768px) {
+    :root {
+        --header-height: auto;
+        --spacing-xl: 2rem;
+        --spacing-2xl: 2.5rem;
+    }
+    
+    /* HEADER */
+    .header-sticky {
+        height: auto;
+        padding: var(--spacing-sm) 0;
+    }
+    
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: var(--spacing-sm);
+        gap: var(--spacing-sm);
+    }
+    
+    .logo {
+        height: 40px;
+    }
+    
+    .header-info {
+        width: 100%;
+    }
+    
+    .header-info h1 {
+        font-size: var(--font-size-base);
+    }
+    
+    .header-info p {
+        font-size: var(--font-size-xs);
+    }
+    
+    .header-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+    
+    .countdown-main {
+        display: none;
+    }
+    
+    .btn-meet {
+        padding: var(--spacing-xs) var(--spacing-sm);
+        font-size: var(--font-size-sm);
+    }
+    
+    /* SIDEBAR */
+    .sidebar {
+        transform: translateX(-100%);
+        width: 80%;
+        max-width: 300px;
+        top: 0;
+        height: 100vh;
+        z-index: 1100;
+    }
+    
+    .sidebar.open {
+        transform: translateX(0);
+    }
+    
+    .hamburger {
+        display: block;
+        position: fixed;
+        top: var(--spacing-sm);
+        left: var(--spacing-sm);
+        z-index: 1200;
+        background-color: var(--color-primary);
+        border-radius: var(--border-radius-md);
+        padding: var(--spacing-sm);
+    }
+    
+    .hamburger span {
+        background-color: var(--color-white);
+    }
+    
+    .hamburger.open span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    
+    .hamburger.open span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.open span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+    }
+    
+    /* MAIN CONTENT */
+    .main-content {
+        margin-left: 0;
+        margin-top: 120px;
+        padding: var(--spacing-md);
+    }
+    
+    /* HERO */
+    .hero {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+    
+    .hero-quote {
+        font-size: var(--font-size-base);
+    }
+    
+    /* MOMENT HEADER */
+    .moment-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-md);
+    }
+    
+    .moment-header h2 {
+        font-size: var(--font-size-xl);
+    }
+    
+    .timer {
+        width: 100%;
+    }
+    
+    /* TIMELINE */
+    .timeline::before {
+        left: 20px;
+    }
+    
+    .timeline-marker {
+        width: 40px;
+        height: 40px;
+        font-size: var(--font-size-lg);
+        left: 20px;
+    }
+    
+    .timeline-content {
+        margin-left: 60px !important;
+        padding: var(--spacing-md);
+    }
+    
+    .timeline-duration {
+        font-size: var(--font-size-sm);
+    }
+    
+    /* CARDS */
+    .card {
+        padding: var(--spacing-md);
+    }
+    
+    .card-title {
+        font-size: var(--font-size-lg);
+    }
+    
+    /* CAROUSEL */
+    .afirmacion-text {
+        font-size: var(--font-size-lg);
+    }
+    
+    .carousel-control {
+        width: 40px;
+        height: 40px;
+        font-size: var(--font-size-xl);
+    }
+    
+    .carousel-control.prev {
+        left: var(--spacing-xs);
+    }
+    
+    .carousel-control.next {
+        right: var(--spacing-xs);
+    }
+    
+    /* FLIP CARDS */
+    .flip-cards-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .flip-card {
+        height: 220px;
+    }
+    
+    .flip-card-front p,
+    .flip-card-back p {
+        font-size: var(--font-size-sm);
+    }
+    
+    /* MYTHS TRUTHS */
+    .myths-truths-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .myth-truth-card {
+        height: 300px;
+    }
+    
+    .statement {
+        font-size: var(--font-size-base);
+    }
+    
+    .question {
+        font-size: var(--font-size-lg);
+    }
+    
+    /* WIZARD */
+    .wizard-steps {
+        flex-direction: column;
+        gap: var(--spacing-xs);
+    }
+    
+    .wizard-step {
+        width: 100%;
+    }
+    
+    /* TABS */
+    .tab-buttons {
+        flex-direction: column;
+    }
+    
+    .tab-button {
+        width: 100%;
+    }
+    
+    /* TABLES */
+    table {
+        font-size: var(--font-size-xs);
+    }
+    
+    table th,
+    table td {
+        padding: var(--spacing-xs);
+    }
+    
+    /* GRIDS */
+    .purpose-grid,
+    .ideas-grid,
+    .resources-grid {
+        grid-template-columns: 1fr !important;
+    }
+    
+    /* FOOTER */
+    .footer {
+        margin-left: 0;
+        padding: var(--spacing-md);
+    }
+    
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    /* MODAL */
+    .modal-content {
+        width: 95%;
+        max-height: 90vh;
+        padding: var(--spacing-md);
+    }
+    
+    /* BUTTONS */
+    .btn-large {
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: var(--font-size-base);
+    }
+    
+    /* TYPOGRAPHY */
+    h1 {
+        font-size: var(--font-size-xl);
+    }
+    
+    h2 {
+        font-size: var(--font-size-lg);
+    }
+    
+    h3 {
+        font-size: var(--font-size-base);
+    }
+    
+    blockquote {
+        font-size: var(--font-size-base);
+        padding-left: var(--spacing-sm);
+    }
+}
+
+/* MOBILE SMALL (max-width: 480px) */
+@media (max-width: 480px) {
+    :root {
+        --spacing-lg: 1.25rem;
+        --spacing-xl: 1.5rem;
+        --spacing-2xl: 2rem;
+    }
+    
+    .main-content {
+        padding: var(--spacing-sm);
+    }
+    
+    .hero {
+        padding: var(--spacing-md) var(--spacing-sm);
+    }
+    
+    .hero-quote {
+        font-size: var(--font-size-sm);
+    }
+    
+    .btn-large {
+        width: 100%;
+    }
+    
+    .moment-header h2 {
+        font-size: var(--font-size-lg);
+    }
+    
+    .timer-display {
+        font-size: var(--font-size-xl);
+    }
+    
+    .afirmacion-text {
+        font-size: var(--font-size-base);
+    }
+    
+    .afirmacion-icons {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+    
+    .flip-card {
+        height: 200px;
+    }
+    
+    .myth-truth-card {
+        height: 280px;
+    }
+    
+    .card {
+        padding: var(--spacing-sm);
+    }
+    
+    .accordion-trigger {
+        padding: var(--spacing-sm);
+    }
+    
+    .accordion-title {
+        font-size: var(--font-size-sm);
+    }
+}
+
+/* PRINT STYLES */
+@media print {
+    .header-sticky,
+    .sidebar,
+    .hamburger,
+    .timer,
+    .btn-primary,
+    .btn-secondary,
+    .btn-timer,
+    .carousel-control,
+    .footer {
+        display: none !important;
+    }
+    
+    .main-content {
+        margin-left: 0;
+        margin-top: 0;
+    }
+    
+    .card {
+        page-break-inside: avoid;
+    }
+    
+    .section-moment {
+        page-break-before: always;
+    }
+}
+
+/* ACCESIBILIDAD - MODO ALTO CONTRASTE */
+@media (prefers-contrast: high) {
+    :root {
+        --color-primary: #000080;
+        --color-secondary: #006400;
+        --color-accent: #ff4500;
+        --color-dark: #000000;
+    }
+    
+    .card {
+        border: 2px solid var(--color-dark);
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+        border: 2px solid var(--color-dark);
+    }
+}
+
+/* MODO OSCURO */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-primary: #1e293b;
+        --bg-secondary: #0f172a;
+        --bg-tertiary: #334155;
+        --color-dark: #f1f5f9;
+        --color-light: #475569;
+    }
+    
+    body {
+        background-color: var(--bg-secondary);
+        color: var(--color-dark);
+    }
+    
+    .card {
+        background-color: var(--bg-primary);
+        color: var(--color-dark);
+    }
+    
+    .flip-card-back {
+        background-color: var(--bg-primary);
+        color: var(--color-dark);
+    }
+    
+    .accordion-trigger {
+        background-color: var(--bg-primary);
+        color: var(--color-dark);
+    }
+    
+    .accordion-content {
+        background-color: var(--bg-tertiary);
+    }
+}
+
+/* REDUCCIÓN DE MOVIMIENTO */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
